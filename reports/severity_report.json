@@ -1,0 +1,37 @@
+{
+    "dataset": "corrupted_bank.csv",
+    "total_rows": 45261,
+    "issues": [
+        {
+            "issue": "Duplicate records",
+            "count": 50,
+            "percentage": 0.11,
+            "severity": "WARNING"
+        },
+        {
+            "issue": "Invalid age",
+            "count": 150,
+            "percentage": 0.33,
+            "severity": "FAIL"
+        },
+        {
+            "issue": "contact unknown values",
+            "count": 13070,
+            "percentage": 28.88,
+            "severity": "FAIL"
+        },
+        {
+            "issue": "poutcome unknown values",
+            "count": 37009,
+            "percentage": 81.77,
+            "severity": "FAIL"
+        },
+        {
+            "issue": "Unexpected job categories: astronaut",
+            "count": 100,
+            "percentage": 0.22,
+            "severity": "FAIL"
+        }
+    ],
+    "overall_status": "FAIL"
+}
