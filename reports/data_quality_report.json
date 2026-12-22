@@ -1,0 +1,14 @@
+{
+    "rows": 45211,
+    "columns": 17,
+    "missing_values": {},
+    "duplicate_rows": 0,
+    "unknown_values": {
+        "job": 288,
+        "education": 1857,
+        "contact": 13020,
+        "poutcome": 36959
+    },
+    "range_issues": {},
+    "overall_status": "WARNING"
+}

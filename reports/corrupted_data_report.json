@@ -1,0 +1,19 @@
+{
+    "schema": {
+        "missing_columns": [],
+        "unexpected_columns": []
+    },
+    "missing_values": {
+        "balance": 100
+    },
+    "duplicate_rows": 50,
+    "unexpected_categories": {
+        "job": [
+            "astronaut"
+        ]
+    },
+    "range_issues": {
+        "age": 150
+    },
+    "overall_status": "FAIL"
+}
